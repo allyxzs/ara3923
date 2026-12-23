@@ -1,0 +1,10 @@
+name: ara3923
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Card Diary — financial diary of credit card with timeline, milestones and monthly retrospective (ARA 3923, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3923:
+    main: src/main.cr
