@@ -1,0 +1,33 @@
+{
+ "n": 3923,
+ "name": "Card Diary",
+ "function": "financial diary of credit card with timeline, milestones and monthly retrospective",
+ "palette": "#f472b6",
+ "layout": "grid",
+ "port": 39230,
+ "defaults": [
+  48.0,
+  3.0,
+  2700.0,
+  2250.0
+ ],
+ "result": [
+  450.0,
+  150.0,
+  16.67,
+  16.0
+ ],
+ "inputs": [
+  "Diary entries",
+  "Months covered",
+  "Total money in",
+  "Total money out"
+ ],
+ "outputs": [
+  "Net over the period",
+  "Average net per month",
+  "Kept share of money in (%)",
+  "Entries per month"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 40 V14 H40 M80 14 H106 V40 M106 80 V106 H80 M40 106 H14 V80\" fill=\"none\" stroke=\"#f472b6\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"60\" r=\"12\" fill=\"#f472b6\"/></svg>"
+}
